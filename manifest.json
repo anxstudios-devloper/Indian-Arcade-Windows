@@ -1,0 +1,25 @@
+{
+  "name": "Indian Arcade",
+  "short_name": "Indian Arcade",
+  "description": "Play. Learn. Win. Desi quiz and arcade games by ANX Studios.",
+  "start_url": "./Indian_Arcade_v1.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF9F0",
+  "theme_color": "#FF6B35",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
